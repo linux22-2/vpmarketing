@@ -263,50 +263,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     alt: "Master Inventory Tracker spreadsheet showing warehouse stock levels, reorder alerts, and stock aging chart",
   },
   {
-    id: "master-sales-kpi-dashboard",
-    title: "Master Sales & KPI Dashboard",
-    fileName: "Master Sales & KPI Dashboard .xlsx",
-    format: "Excel",
-    category: "Business Dashboards",
-    description:
-      "One screen for revenue, orders, AOV, margin and marketplace split.",
-    image: "/images/real/tool-08.jpg",
-    alt: "Master Sales and KPI Dashboard showing revenue, order count, AOV, net profit, and marketplace share charts",
-  },
-  {
-    id: "product-research-score",
-    title: "Product Research Score Calculator",
-    fileName: "Product Research Score Calculator .xlsx",
-    format: "Excel",
-    category: "Business Checklists",
-    description:
-      "Score any product idea out of 100 before you invest a single rupee.",
-    image: "/images/real/tool-13.jpg",
-    alt: "Product Research Score Calculator spreadsheet scoring product ideas on demand, margin, competition, and viability",
-  },
-  {
-    id: "competitor-price-tracker",
-    title: "Competitor Price Tracker",
-    fileName: "Competitor Price Tracker .xlsx",
-    format: "Excel",
-    category: "Profit Calculators",
-    description:
-      "Daily price monitoring with gap analysis and repricing suggestions.",
-    image: "/images/real/tool-14.jpg",
-    alt: "Competitor Price Tracker spreadsheet comparing seller prices, competitor pricing, gaps, and repricing status",
-  },
-  {
-    id: "monthly-cash-flow-planner",
-    title: "Monthly Cash Flow Planner",
-    fileName: "Monthly Cash Flow Planner .xlsx",
-    format: "Excel",
-    category: "Finance Tools",
-    description:
-      "Track every rupee in and out with a 12-month running balance.",
-    image: "/images/real/tool-15.jpg",
-    alt: "Monthly Cash Flow Planner spreadsheet displaying inflows, outflows, net cash flow, and 12-month running balance",
-  },
-  {
     id: "amazon-ppc-planner",
     title: "Amazon PPC Campaign Planner",
     fileName: "Amazon PPC Campaign Planner .xlsx",
@@ -362,6 +318,17 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     alt: "Return and RTO Analysis Sheet showing return reasons, RTO percentage, and monthly loss breakdown",
   },
   {
+    id: "master-sales-kpi-dashboard",
+    title: "Master Sales & KPI Dashboard",
+    fileName: "Master Sales & KPI Dashboard .xlsx",
+    format: "Excel",
+    category: "Business Dashboards",
+    description:
+      "One screen for revenue, orders, AOV, margin and marketplace split.",
+    image: "/images/real/tool-08.jpg",
+    alt: "Master Sales and KPI Dashboard showing revenue, order count, AOV, net profit, and marketplace share charts",
+  },
+  {
     id: "gst-profit-loss-tracker",
     title: "GST & Profit-Loss Tracker",
     fileName: "GST & Profit-Loss Tracker .xlsx",
@@ -404,6 +371,39 @@ export const GALLERY_ITEMS: GalleryItem[] = [
       "Rate every vendor on quality, price, delivery and communication.",
     image: "/images/real/tool-12.jpg",
     alt: "Supplier Performance Scorecard spreadsheet evaluating vendor quality, pricing, lead time, and reliability",
+  },
+  {
+    id: "product-research-score",
+    title: "Product Research Score Calculator",
+    fileName: "Product Research Score Calculator .xlsx",
+    format: "Excel",
+    category: "Business Checklists",
+    description:
+      "Score any product idea out of 100 before you invest a single rupee.",
+    image: "/images/real/tool-13.jpg",
+    alt: "Product Research Score Calculator spreadsheet scoring product ideas on demand, margin, competition, and viability",
+  },
+  {
+    id: "competitor-price-tracker",
+    title: "Competitor Price Tracker",
+    fileName: "Competitor Price Tracker .xlsx",
+    format: "Excel",
+    category: "Profit Calculators",
+    description:
+      "Daily price monitoring with gap analysis and repricing suggestions.",
+    image: "/images/real/tool-14.jpg",
+    alt: "Competitor Price Tracker spreadsheet comparing seller prices, competitor pricing, gaps, and repricing status",
+  },
+  {
+    id: "monthly-cash-flow-planner",
+    title: "Monthly Cash Flow Planner",
+    fileName: "Monthly Cash Flow Planner .xlsx",
+    format: "Excel",
+    category: "Finance Tools",
+    description:
+      "Track every rupee in and out with a 12-month running balance.",
+    image: "/images/real/tool-15.jpg",
+    alt: "Monthly Cash Flow Planner spreadsheet displaying inflows, outflows, net cash flow, and 12-month running balance",
   },
   {
     id: "meta-ads-performance-dashboard",

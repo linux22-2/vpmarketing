@@ -18,7 +18,7 @@ import {
 export function ProductGallery() {
   const [selectedCategory, setSelectedCategory] =
     useState<GalleryCategory>("All");
-  const [showAll, setShowAll] = useState(false);
+  const [showAll, setShowAll] = useState(true);
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
 
   const filteredItems = useMemo(() => {
