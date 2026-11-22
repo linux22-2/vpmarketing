@@ -1,0 +1,50 @@
+@import "tailwindcss" source("../");
+
+:root {
+  --bg-primary: #080d1b;
+  --bg-secondary: #10182b;
+  --bg-card: #151f35;
+  --accent-primary: #397bff;
+  --accent-secondary: #7c3aed;
+  --highlight-yellow: #ffc83d;
+  --text-primary: #ffffff;
+  --text-secondary: #aab7d0;
+  --success-green: #22c55e;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #080d1b;
+  color: #ffffff;
+  overflow-x: clip;
+}
+
+body {
+  background-color: #080d1b;
+  color: #ffffff;
+  font-family: var(--font-plus-jakarta), var(--font-inter), system-ui, -apple-system, sans-serif;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Custom utility for subtle scrollbar hiding on mobile category tabs */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
