@@ -74,13 +74,13 @@ export function HeroSection() {
 
           {/* Product Visual Showcase */}
           <div className="order-2 lg:col-span-6">
-            <div className="overflow-hidden rounded-2xl border border-white/10 bg-[#10182B] p-2 shadow-2xl sm:p-3">
+            <div className="mx-auto max-w-lg overflow-hidden rounded-2xl border border-white/10 bg-[#10182B] p-2 shadow-2xl sm:p-3 lg:max-w-none">
               <div className="overflow-hidden rounded-xl bg-[#080D1B]">
                 <Image
-                  src="/images/hero-toolkit-showcase.png"
-                  alt="Ultimate E-Commerce Seller Toolkit dashboard, multi-marketplace profit calculator, and operations checklist preview"
-                  width={1200}
-                  height={900}
+                  src="/images/real/hero-poster.png"
+                  alt="Ultimate E-Commerce Seller Toolkit promotional showcase featuring business dashboard, modules, checklist, and ₹299 lifetime validity"
+                  width={1254}
+                  height={1254}
                   priority
                   sizes="(max-width: 1024px) 100vw, 560px"
                   className="h-auto w-full object-cover"

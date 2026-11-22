@@ -21,7 +21,7 @@ export default function HomePage() {
     "@type": "Product",
     name: siteConfig.productName,
     description: siteConfig.description,
-    image: `${siteConfig.siteUrl}/images/hero-toolkit-showcase.png`,
+    image: `${siteConfig.siteUrl}/images/real/hero-poster.png`,
     brand: {
       "@type": "Brand",
       name: siteConfig.brandName,

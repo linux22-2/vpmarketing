@@ -33,6 +33,8 @@ export type GalleryCategory =
 export interface GalleryItem {
   id: string;
   title: string;
+  fileName: string;
+  format: "Excel" | "Sheets";
   category: Exclude<GalleryCategory, "All">;
   description: string;
   image: string;
@@ -239,76 +241,224 @@ export const GALLERY_CATEGORIES: GalleryCategory[] = [
 
 export const GALLERY_ITEMS: GalleryItem[] = [
   {
-    id: "profit-calculator",
-    title: "Marketplace Profit & Fee Calculator",
+    id: "universal-margin-calculator",
+    title: "Universal Product Margin Calculator",
+    fileName: "Universal Product Margin Calculator .xlsx",
+    format: "Excel",
     category: "Profit Calculators",
     description:
-      "Compare Meesho, Amazon, Flipkart, and Shopify selling prices, fees, GST, shipping, and net margin per unit.",
-    image: "/images/previews/profit-calculator.png",
-    alt: "Spreadsheet preview of the Marketplace Profit and Fee Calculator showing selling price, platform fees, GST, and net profit margin in rupees",
+      "Enter cost, fees & ads spend — get true net margin per SKU instantly.",
+    image: "/images/real/tool-01.jpg",
+    alt: "Universal Product Margin Calculator spreadsheet showing SKU cost, marketplace fee, shipping, GST, and net margin percentage",
   },
   {
-    id: "business-dashboard",
-    title: "Executive Seller KPI Dashboard",
-    category: "Business Dashboards",
-    description:
-      "Monitor monthly gross sales, net estimated profit, return rate, and channel revenue split in one view.",
-    image: "/images/previews/business-dashboard.png",
-    alt: "Executive Seller KPI Dashboard showing weekly revenue vs net profit bar chart and marketplace channel breakdown",
-  },
-  {
-    id: "inventory-template",
-    title: "SKU Inventory & Reorder Tracker",
+    id: "master-inventory-tracker",
+    title: "Master Inventory Tracker",
+    fileName: "Master Inventory Tracker .xlsx",
+    format: "Excel",
     category: "Inventory Templates",
     description:
-      "Track opening stock, 30-day sales velocity, closing stock value, and automated low-stock reorder alerts.",
-    image: "/images/previews/inventory-template.png",
-    alt: "SKU Inventory and Reorder Tracker spreadsheet showing stock quantities, reorder thresholds, and status indicators",
+      "Live stock levels, reorder alerts and dead-stock aging in one sheet.",
+    image: "/images/real/tool-02.jpg",
+    alt: "Master Inventory Tracker spreadsheet showing warehouse stock levels, reorder alerts, and stock aging chart",
   },
   {
-    id: "order-tracker",
-    title: "Daily Order & COD Settlement Log",
-    category: "Order Trackers",
+    id: "master-sales-kpi-dashboard",
+    title: "Master Sales & KPI Dashboard",
+    fileName: "Master Sales & KPI Dashboard .xlsx",
+    format: "Excel",
+    category: "Business Dashboards",
     description:
-      "Log prepaid vs COD orders, delivery statuses, RTO deductions, and pending marketplace bank settlements.",
-    image: "/images/previews/order-tracker.png",
-    alt: "Daily Order and COD Settlement Log showing order IDs, marketplace channels, delivery statuses, and payout reconciliation",
+      "One screen for revenue, orders, AOV, margin and marketplace split.",
+    image: "/images/real/tool-08.jpg",
+    alt: "Master Sales and KPI Dashboard showing revenue, order count, AOV, net profit, and marketplace share charts",
   },
   {
-    id: "marketing-planner",
-    title: "Ad Budget & ROAS Campaign Planner",
-    category: "Marketing Planners",
-    description:
-      "Plan monthly ad budgets across Meta, Amazon, Flipkart, and Meesho while monitoring CPA and ROAS.",
-    image: "/images/previews/marketing-planner.png",
-    alt: "Ad Budget and ROAS Campaign Planner spreadsheet displaying campaign spend, order count, cost per order, and ROAS",
-  },
-  {
-    id: "finance-tools",
-    title: "GST Invoice & Expense Ledger",
-    category: "Finance Tools",
-    description:
-      "Organize taxable sales values, CGST/SGST/IGST calculations, and monthly Input Tax Credit records.",
-    image: "/images/previews/finance-tools.png",
-    alt: "GST Invoice and Expense Ledger spreadsheet showing taxable values, CGST, SGST, IGST splits, and invoice totals",
-  },
-  {
-    id: "business-checklist",
-    title: "Store Launch & Daily Operations Checklist",
+    id: "product-research-score",
+    title: "Product Research Score Calculator",
+    fileName: "Product Research Score Calculator .xlsx",
+    format: "Excel",
     category: "Business Checklists",
     description:
-      "Follow structured SOP checklists covering pre-launch pricing checks, listing SEO, dispatch, and weekly audits.",
-    image: "/images/previews/business-checklist.png",
-    alt: "Seller Launch and Daily Operations Checklist showing store phases, owners, priority badges, and completion status",
+      "Score any product idea out of 100 before you invest a single rupee.",
+    image: "/images/real/tool-13.jpg",
+    alt: "Product Research Score Calculator spreadsheet scoring product ideas on demand, margin, competition, and viability",
   },
   {
-    id: "product-research",
-    title: "Product Research & Margin Evaluator",
+    id: "competitor-price-tracker",
+    title: "Competitor Price Tracker",
+    fileName: "Competitor Price Tracker .xlsx",
+    format: "Excel",
     category: "Profit Calculators",
     description:
-      "Score new product ideas by sourcing cost, weight slab, target price, and estimated post-deduction margin.",
-    image: "/images/previews/product-research.png",
-    alt: "Product Research and Margin Evaluator spreadsheet comparing product candidates, weight brackets, and margin percentages",
+      "Daily price monitoring with gap analysis and repricing suggestions.",
+    image: "/images/real/tool-14.jpg",
+    alt: "Competitor Price Tracker spreadsheet comparing seller prices, competitor pricing, gaps, and repricing status",
+  },
+  {
+    id: "monthly-cash-flow-planner",
+    title: "Monthly Cash Flow Planner",
+    fileName: "Monthly Cash Flow Planner .xlsx",
+    format: "Excel",
+    category: "Finance Tools",
+    description:
+      "Track every rupee in and out with a 12-month running balance.",
+    image: "/images/real/tool-15.jpg",
+    alt: "Monthly Cash Flow Planner spreadsheet displaying inflows, outflows, net cash flow, and 12-month running balance",
+  },
+  {
+    id: "amazon-ppc-planner",
+    title: "Amazon PPC Campaign Planner",
+    fileName: "Amazon PPC Campaign Planner .xlsx",
+    format: "Excel",
+    category: "Marketing Planners",
+    description:
+      "Plan budgets and track ACOS, ROAS & CPC campaign by campaign.",
+    image: "/images/real/tool-03.jpg",
+    alt: "Amazon PPC Campaign Planner spreadsheet tracking campaign budgets, ACOS, ROAS, and CPC performance",
+  },
+  {
+    id: "keyword-research-tracker",
+    title: "Keyword Research Tracker",
+    fileName: "Keyword Research Tracker .xlsx",
+    format: "Sheets",
+    category: "Marketing Planners",
+    description:
+      "Rank tracking with search volume, difficulty and a weekly heatmap.",
+    image: "/images/real/tool-04.jpg",
+    alt: "Keyword Research Tracker sheet showing search volume, keyword difficulty, and weekly ranking heatmap",
+  },
+  {
+    id: "break-even-price-calculator",
+    title: "Break-Even Price Calculator",
+    fileName: "Break-Even Price Calculator .xlsx",
+    format: "Excel",
+    category: "Profit Calculators",
+    description:
+      "Know the exact price where you stop losing money on every order.",
+    image: "/images/real/tool-05.jpg",
+    alt: "Break-Even Price Calculator spreadsheet showing minimum viable selling price and cost-margin curve",
+  },
+  {
+    id: "marketplace-fee-comparator",
+    title: "Marketplace Fee Comparator",
+    fileName: "Marketplace Fee Comparator .xlsx",
+    format: "Excel",
+    category: "Profit Calculators",
+    description:
+      "Amazon vs Flipkart vs Meesho fees compared side by side per SKU.",
+    image: "/images/real/tool-06.jpg",
+    alt: "Marketplace Fee Comparator spreadsheet comparing referral, closing, and shipping fees across marketplaces",
+  },
+  {
+    id: "return-rto-analysis",
+    title: "Return & RTO Analysis Sheet",
+    fileName: "Return & RTO Analysis Sheet .xlsx",
+    format: "Excel",
+    category: "Order Trackers",
+    description:
+      "Find the real reason behind returns and cut RTO losses month on month.",
+    image: "/images/real/tool-07.jpg",
+    alt: "Return and RTO Analysis Sheet showing return reasons, RTO percentage, and monthly loss breakdown",
+  },
+  {
+    id: "gst-profit-loss-tracker",
+    title: "GST & Profit-Loss Tracker",
+    fileName: "GST & Profit-Loss Tracker .xlsx",
+    format: "Excel",
+    category: "Finance Tools",
+    description:
+      "Monthly P&L with GST input/output and a clean profit waterfall.",
+    image: "/images/real/tool-09.jpg",
+    alt: "GST and Profit-Loss Tracker spreadsheet summarizing monthly revenue, GST input/output, and net profit waterfall",
+  },
+  {
+    id: "order-management-tracker",
+    title: "Order Management Tracker",
+    fileName: "Order Management Tracker .xlsx",
+    format: "Excel",
+    category: "Order Trackers",
+    description:
+      "Every order from placed to delivered with SLA and payment status.",
+    image: "/images/real/tool-10.jpg",
+    alt: "Order Management Tracker spreadsheet showing order IDs, COD vs prepaid split, courier status, and SLA funnel",
+  },
+  {
+    id: "shipping-partner-comparison",
+    title: "Shipping Partner Comparison",
+    fileName: "Shipping Partner Comparison .xlsx",
+    format: "Excel",
+    category: "Order Trackers",
+    description:
+      "Compare courier rates, zones, on-time % and RTO before you commit.",
+    image: "/images/real/tool-11.jpg",
+    alt: "Shipping Partner Comparison spreadsheet comparing courier charges, zone rates, and delivery performance",
+  },
+  {
+    id: "supplier-performance-scorecard",
+    title: "Supplier Performance Scorecard",
+    fileName: "Supplier Performance Scorecard .xlsx",
+    format: "Excel",
+    category: "Inventory Templates",
+    description:
+      "Rate every vendor on quality, price, delivery and communication.",
+    image: "/images/real/tool-12.jpg",
+    alt: "Supplier Performance Scorecard spreadsheet evaluating vendor quality, pricing, lead time, and reliability",
+  },
+  {
+    id: "meta-ads-performance-dashboard",
+    title: "Meta Ads Performance Dashboard",
+    fileName: "Meta Ads Performance Dashboard .xlsx",
+    format: "Excel",
+    category: "Business Dashboards",
+    description:
+      "Campaign, ad set and creative level ROAS tracking that scales.",
+    image: "/images/real/tool-16.jpg",
+    alt: "Meta Ads Performance Dashboard showing ad spend, revenue, ROAS, CPM, CTR, and creative comparison charts",
+  },
+  {
+    id: "social-media-content-calendar",
+    title: "Social Media Content Calendar",
+    fileName: "Social Media Content Calendar .xlsx",
+    format: "Sheets",
+    category: "Marketing Planners",
+    description:
+      "30-day posting plan for Instagram, YouTube and WhatsApp.",
+    image: "/images/real/tool-17.jpg",
+    alt: "Social Media Content Calendar spreadsheet organizing 30-day posts across Instagram, YouTube, and WhatsApp",
+  },
+  {
+    id: "amazon-listing-optimisation-checklist",
+    title: "Amazon Listing Optimisation Checklist",
+    fileName: "Amazon Listing Optimisation Checklist .xlsx",
+    format: "Excel",
+    category: "Business Checklists",
+    description:
+      "Score every listing out of 100 before it goes live.",
+    image: "/images/real/tool-18.jpg",
+    alt: "Amazon Listing Optimisation Checklist scoring titles, bullet points, images, A+ content, and keywords out of 100",
+  },
+  {
+    id: "employee-salary-attendance-sheet",
+    title: "Employee Salary & Attendance Sheet",
+    fileName: "Employee Salary & Attendance Sheet .xlsx",
+    format: "Excel",
+    category: "Finance Tools",
+    description:
+      "Payroll, leaves, overtime and incentives handled in one place.",
+    image: "/images/real/tool-19.jpg",
+    alt: "Employee Salary and Attendance Sheet calculating monthly attendance, overtime, deductions, and net payroll",
+  },
+  {
+    id: "festive-sale-planning-calculator",
+    title: "Festive Sale Planning Calculator",
+    fileName: "Festive Sale Planning Calculator .xlsx",
+    format: "Excel",
+    category: "Business Checklists",
+    description:
+      "Plan discounts, stock and ad budget for festive sale events.",
+    image: "/images/real/tool-20.jpg",
+    alt: "Festive Sale Planning Calculator spreadsheet planning discounts, inventory targets, and promotional budgets",
   },
 ];
 
