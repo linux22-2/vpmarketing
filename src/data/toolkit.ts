@@ -466,7 +466,7 @@ export const HOW_IT_WORKS_STEPS: StepItem[] = [
   {
     step: "Step 01",
     title: "Purchase the Toolkit",
-    description: "Complete your secure one-time payment of ₹299.",
+    description: "Complete your one-time payment of ₹299 at checkout.",
   },
   {
     step: "Step 02",
@@ -523,28 +523,497 @@ export const AUDIENCE_ITEMS: AudienceItem[] = [
 
 export const COMPARISON_ROWS: ComparisonRow[] = [
   {
-    without: "Creating spreadsheets manually",
-    with: "Ready-to-use templates",
+    without: "Building GST & reconciliation sheets from scratch every month",
+    with: "GST, input/output & P&L templates ready in minutes",
   },
   {
-    without: "Repeated calculations",
-    with: "Prepared calculators",
+    without: "Guessing ad budgets and PPC bids across campaigns",
+    with: "PPC planner & ROAS calculators to evaluate ad spend clearly",
   },
   {
-    without: "Scattered business information",
-    with: "Organized tracking resources",
+    without: "Return & RTO deductions eating into profits untracked",
+    with: "Dedicated RTO & return analysis sheets per marketplace",
   },
   {
-    without: "Starting reports from zero",
-    with: "Reusable dashboard templates",
+    without: "Managing Amazon, Flipkart, Meesho & Shopify in scattered sheets",
+    with: "Unified calculators & trackers built for multi-channel sellers",
   },
   {
-    without: "Building checklists manually",
-    with: "Ready-made checklists",
+    without: "Stockouts or dead-stock inventory piling up unnoticed",
+    with: "Inventory trackers with reorder alerts & stock aging views",
   },
   {
-    without: "Planning everything independently",
-    with: "Structured planning resources",
+    without: "Writing SOPs, checklists & buyer support replies repeatedly",
+    with: "350+ ready-to-use templates, SOPs & support scripts",
+  },
+];
+
+export interface ExplorerModuleItem {
+  id: string;
+  title: string;
+  count: string;
+  summary: string;
+  tools: string[];
+}
+
+export const MODULE_EXPLORER_ITEMS: ExplorerModuleItem[] = [
+  {
+    id: "product-research",
+    title: "Product Research & Sourcing",
+    count: "18 Tools",
+    summary: "Evaluate product ideas, demand trends, landed costs, and sourcing viability before investing.",
+    tools: [
+      "Product Research Score Calculator",
+      "Winning Product Validator",
+      "Niche Selection Matrix",
+      "Competitor Product Analysis",
+      "Supplier Quotation Comparison",
+      "Import Duty & Landed Cost Calculator",
+      "Demand Seasonality Planner",
+      "New Product Launch Checklist",
+    ],
+  },
+  {
+    id: "vendor-mgmt",
+    title: "Supplier & Vendor Management",
+    count: "14 Tools",
+    summary: "Compare suppliers on pricing, lead times, sample quality, and MOQ terms.",
+    tools: [
+      "Supplier Performance Scorecard",
+      "Vendor Onboarding Checklist",
+      "MOQ & Payment Term Tracker",
+      "Sample Quality Inspection Sheet",
+      "Purchase Order Template",
+      "Raw Material Cost Tracker",
+    ],
+  },
+  {
+    id: "amazon-tools",
+    title: "Amazon India Seller Tools",
+    count: "20 Tools",
+    summary: "Tools built around Amazon seller pricing, PPC planning, listing audits, and inventory restock.",
+    tools: [
+      "Amazon PPC Campaign Planner",
+      "FBA vs FBM Cost Comparator",
+      "Amazon Listing Optimisation Checklist",
+      "Amazon Fee & Margin Calculator",
+      "Search Term Report Analyzer",
+      "Account Health & Case Log Tracker",
+    ],
+  },
+  {
+    id: "flipkart-tools",
+    title: "Flipkart Seller Tools",
+    count: "16 Tools",
+    summary: "Plan festive sale readiness, track tier charges, returns, and catalog quality.",
+    tools: [
+      "Festive Sale Planning Calculator",
+      "Flipkart Fee & Profit Calculator",
+      "Listing Quality Checklist",
+      "Flipkart Return & Exchange Tracker",
+      "Catalog Compliance Checklist",
+      "Dispatch & SLA Tracker",
+    ],
+  },
+  {
+    id: "meesho-tools",
+    title: "Meesho Seller Tools",
+    count: "16 Tools",
+    summary: "Monitor RTO percentages, NDR follow-ups, shipping slabs, and order settlements.",
+    tools: [
+      "RTO Rate Calculator & Analyzer",
+      "Meesho Pricing & Margin Calculator",
+      "NDR Follow-Up Tracker",
+      "Payment Reconciliation Sheet",
+      "Catalog Bulk Upload Tracker",
+      "Meesho Growth Dashboard",
+    ],
+  },
+  {
+    id: "shopify-d2c",
+    title: "Shopify / D2C Store Tools",
+    count: "18 Tools",
+    summary: "Manage storefront launch audits, COD vs prepaid ratios, and customer LTV.",
+    tools: [
+      "Shopify Store Setup Checklist",
+      "Customer LTV Calculator",
+      "COD vs Prepaid Analysis Sheet",
+      "Abandoned Cart Recovery Tracker",
+      "D2C Website Audit Checklist",
+      "Email & WhatsApp Campaign Planner",
+    ],
+  },
+  {
+    id: "listing-seo",
+    title: "Listing & SEO Optimization",
+    count: "16 Tools",
+    summary: "Organize high-intent keywords, titles, bullet points, and search rank tracking.",
+    tools: [
+      "Keyword Research Tracker",
+      "Title & Bullet Point Copy Framework",
+      "Backend Search Term Planner",
+      "A+ Content Structure Planner",
+      "Weekly Rank Heatmap Sheet",
+      "Category Keyword Matrix",
+    ],
+  },
+  {
+    id: "pricing-margins",
+    title: "Pricing & Margin Calculators",
+    count: "18 Tools",
+    summary: "Know your exact break-even price, net margin, and fee impact per SKU.",
+    tools: [
+      "Universal Product Margin Calculator",
+      "Break-Even Price Calculator",
+      "Marketplace Fee Comparator",
+      "Competitor Price Tracker",
+      "Bundle & Combo Pricing Sheet",
+      "Discount Impact Calculator",
+    ],
+  },
+  {
+    id: "inventory",
+    title: "Inventory Management",
+    count: "16 Tools",
+    summary: "Track live stock across warehouses, reorder points, and slow-moving inventory.",
+    tools: [
+      "Master Inventory Tracker",
+      "Reorder Point & Safety Stock Sheet",
+      "Dead-Stock Aging Report",
+      "Multi-Warehouse Stock Split",
+      "SKU Velocity Tracker",
+      "Stock Audit Checklist",
+    ],
+  },
+  {
+    id: "orders",
+    title: "Order Management",
+    count: "14 Tools",
+    summary: "Track orders from placed to delivered with COD/prepaid splits and SLA timers.",
+    tools: [
+      "Order Management Tracker",
+      "Daily Dispatch Checklist",
+      "COD Remittance Reconciliation",
+      "Order Cancellation Log",
+      "Pending Settlement Tracker",
+      "Fulfillment SLA Dashboard",
+    ],
+  },
+  {
+    id: "shipping",
+    title: "Shipping & Logistics",
+    count: "14 Tools",
+    summary: "Compare courier zones, weight slabs, on-time rates, and volumetric weights.",
+    tools: [
+      "Shipping Partner Comparison",
+      "Volumetric Weight Calculator",
+      "Zone-Wise Freight Matrix",
+      "Courier RTO Rate Tracker",
+      "Packaging Dimension Planner",
+      "AWB & NDR Tracking Log",
+    ],
+  },
+  {
+    id: "returns-rto",
+    title: "Returns & RTO Management",
+    count: "14 Tools",
+    summary: "Identify top return reasons, damaged-in-transit claims, and RTO cost leaks.",
+    tools: [
+      "Return & RTO Analysis Sheet",
+      "Claim & Dispute Tracker",
+      "RTO Reduction Action Plan",
+      "Customer Return Reason Log",
+      "Wrong Return Evidence Checklist",
+      "Refurbishment & Recovery Sheet",
+    ],
+  },
+  {
+    id: "customer-service",
+    title: "Customer Service",
+    count: "12 Tools",
+    summary: "Handle buyer queries, delivery updates, and review follow-ups consistently.",
+    tools: [
+      "WhatsApp & Email Reply Templates",
+      "Order Delay Notification Scripts",
+      "Replacement & Refund Workflow",
+      "Feedback Request Templates",
+      "Escalation Handling SOP",
+      "Support Ticket Tracker",
+    ],
+  },
+  {
+    id: "meta-ads",
+    title: "Meta Ads Toolkit",
+    count: "16 Tools",
+    summary: "Track campaign, ad set, and creative-level CPM, CTR, CPA, and ROAS.",
+    tools: [
+      "Meta Ads Performance Dashboard",
+      "Creative Testing Matrix",
+      "Ad Budget Pacing Calculator",
+      "Audience Hook & Copy Planner",
+      "Break-Even ROAS Calculator",
+      "Retargeting Funnel Checklist",
+    ],
+  },
+  {
+    id: "google-ads",
+    title: "Google Ads & Shopping",
+    count: "14 Tools",
+    summary: "Structure search campaigns, negative keywords, and shopping feed audits.",
+    tools: [
+      "Google Shopping Feed Checklist",
+      "Search Campaign Planner",
+      "Negative Keyword Master List",
+      "CPC & Impression Share Sheet",
+      "PMax Asset Group Planner",
+      "Landing Page Alignment Audit",
+    ],
+  },
+  {
+    id: "social-media",
+    title: "Social Media & Influencer",
+    count: "14 Tools",
+    summary: "Plan 30-day content calendars and track creator collaborations cleanly.",
+    tools: [
+      "Social Media Content Calendar",
+      "Influencer Outreach Tracker",
+      "Creator ROI & Coupon Log",
+      "Reels & Shorts Hook Bank",
+      "UGC Brief Template",
+      "Monthly Engagement Tracker",
+    ],
+  },
+  {
+    id: "photography",
+    title: "Content & Photography",
+    count: "12 Tools",
+    summary: "Standardize product shoot briefs, infographic callouts, and listing visuals.",
+    tools: [
+      "Product Shoot Shot-List",
+      "Infographic Copy Planner",
+      "Marketplace Image Spec Guide",
+      "Lifestyle Shoot Checklist",
+      "Video Demo Script Template",
+      "Visual QA Checklist",
+    ],
+  },
+  {
+    id: "brand-packaging",
+    title: "Brand & Packaging",
+    count: "12 Tools",
+    summary: "Organize unboxing inserts, barcode labels, and packaging cost per order.",
+    tools: [
+      "Packaging Cost Calculator",
+      "Thank-You Card Copy Templates",
+      "Barcode & SKU Label Checklist",
+      "Protective Packaging SOP",
+      "Brand Style Reference Sheet",
+      "Unboxing Experience Audit",
+    ],
+  },
+  {
+    id: "seasonal-sales",
+    title: "Seasonal Sale Planning",
+    count: "14 Tools",
+    summary: "Prepare inventory buffers, promo discounts, and ad spend for peak sale days.",
+    tools: [
+      "Festive Sale Planning Calculator",
+      "Peak Season Stock Forecast",
+      "Deal & Coupon Margin Check",
+      "Hourly Sale Tracking Sheet",
+      "Post-Sale Reconciliation Log",
+      "Sale Readiness Checklist",
+    ],
+  },
+  {
+    id: "finance-gst",
+    title: "Financial Management & GST",
+    count: "18 Tools",
+    summary: "Organize GST input/output summaries, cash flow forecasts, and monthly P&L.",
+    tools: [
+      "Monthly Cash Flow Planner",
+      "GST & Profit-Loss Tracker",
+      "GST Invoice & Expense Ledger",
+      "TCS / TDS Reconciliation Sheet",
+      "Working Capital Planner",
+      "Monthly Expense Categorizer",
+    ],
+  },
+  {
+    id: "hr-team",
+    title: "HR & Team Management",
+    count: "12 Tools",
+    summary: "Manage team attendance, payroll sheets, and daily warehouse role checklists.",
+    tools: [
+      "Employee Salary & Attendance Sheet",
+      "Warehouse Staff Shift Roster",
+      "Packing Team KPI Sheet",
+      "Role Onboarding Checklist",
+      "Leave & Overtime Tracker",
+      "Weekly Ops Standup Template",
+    ],
+  },
+  {
+    id: "strategy",
+    title: "Business Planning & Strategy",
+    count: "16 Tools",
+    summary: "Set quarterly revenue targets, SKU expansion plans, and channel roadmaps.",
+    tools: [
+      "Quarterly OKR & Goal Planner",
+      "90-Day Brand Launch Roadmap",
+      "Channel Expansion Checklist",
+      "Unit Economics Model",
+      "Competitor Benchmarking Matrix",
+      "Monthly Review Deck Template",
+    ],
+  },
+  {
+    id: "dashboards",
+    title: "Master Dashboards & KPIs",
+    count: "16 Tools",
+    summary: "See revenue, orders, AOV, net margin, and channel split in unified views.",
+    tools: [
+      "Master Sales & KPI Dashboard",
+      "Daily Executive Snapshot",
+      "Weekly Channel Scorecard",
+      "SKU Profitability Leaderboard",
+      "Return vs Delivered Ratio View",
+      "Monthly Trend Comparison",
+    ],
+  },
+  {
+    id: "legal-compliance",
+    title: "Legal & Compliance",
+    count: "12 Tools",
+    summary: "Keep seller registrations, trademark checklists, and vendor agreements organized.",
+    tools: [
+      "Seller Compliance Checklist",
+      "Vendor Agreement Draft Template",
+      "Trademark Filing Prep Sheet",
+      "FSSAI / BIS / Legal Metrology Log",
+      "NDA Template for Agencies",
+      "Document Renewal Calendar",
+    ],
+  },
+];
+
+export const FORMAT_BREAKDOWN = [
+  { label: "Excel / Google Sheets", detail: "Calculators, Trackers & Dashboards" },
+  { label: "Word Documents", detail: "SOPs, Scripts & Agreements" },
+  { label: "Presentation Decks", detail: "Planning & Review Templates" },
+  { label: "PDF Guides", detail: "Print-Ready Checklists & Manuals" },
+] as const;
+
+export interface PlatformCoverageItem {
+  id: string;
+  name: string;
+  toolCount: string;
+  summary: string;
+  highlights: string[];
+  allTools: string[];
+  accent: string;
+}
+
+export const PLATFORM_COVERAGE_ITEMS: PlatformCoverageItem[] = [
+  {
+    id: "amazon",
+    name: "Amazon India",
+    toolCount: "20 Tools",
+    summary:
+      "Calculators and checklists built around Amazon search workflows, PPC ACOS tracking, FBA/FBM comparison, and listing audits.",
+    highlights: [
+      "Amazon PPC Campaign Planner",
+      "FBA vs FBM Cost Comparator",
+      "Listing Optimisation Checklist",
+      "Account Health & Case Log Tracker",
+    ],
+    allTools: [
+      "Amazon Keyword Research Tracker",
+      "Amazon A+ Content Planner",
+      "Amazon Fee & Profit Calculator",
+      "Amazon Inventory Restock Planner",
+      "Amazon Review & Rating Tracker",
+      "Amazon Brand Registry Checklist",
+      "Amazon Deal & Coupon Planner",
+      "Amazon Return Rate Analyzer",
+      "Amazon Competitor Price Tracker",
+      "Search Term Report Analyzer",
+      "Suppressed Listing Fix Checklist",
+      "Amazon Seller SOP Manual",
+    ],
+    accent: "text-[#FFC83D] border-[#FFC83D]/30 bg-[#FFC83D]/10",
+  },
+  {
+    id: "flipkart",
+    name: "Flipkart",
+    toolCount: "16 Tools",
+    summary:
+      "Structured sheets for festive sale planning, tier fee checks, inventory cover, and return tracking.",
+    highlights: [
+      "Festive Sale Planning Calculator",
+      "Flipkart Fee & Profit Calculator",
+      "Listing Quality Checklist",
+      "Return & Exchange Tracker",
+    ],
+    allTools: [
+      "Flipkart Keyword Optimization Sheet",
+      "Inventory & Dispatch Tracker",
+      "Catalog Compliance Checklist",
+      "Price Recommendation Tracker",
+      "Order Defect Log",
+      "Competitor Analysis Sheet",
+      "Account Penalty Tracker",
+      "Flipkart Seller SOP",
+    ],
+    accent: "text-[#8AB6FF] border-[#397BFF]/35 bg-[#397BFF]/10",
+  },
+  {
+    id: "meesho",
+    name: "Meesho",
+    toolCount: "16 Tools",
+    summary:
+      "Track shipping weight slabs, RTO percentages, NDR follow-ups, and marketplace payouts accurately.",
+    highlights: [
+      "RTO Rate Calculator & Analyzer",
+      "Pricing & Margin Calculator",
+      "NDR Follow-Up Tracker",
+      "Payment Reconciliation Sheet",
+    ],
+    allTools: [
+      "Meesho Listing Optimization Checklist",
+      "Supplier Panel Order Tracker",
+      "Return & RTO Analysis Sheet",
+      "Catalog Bulk Upload Tracker",
+      "Meesho Ads Campaign Planner",
+      "Rating & Quality Tracker",
+      "Stock Availability Planner",
+      "Meesho Growth Dashboard",
+    ],
+    accent: "text-[#C4B5FD] border-[#7C3AED]/35 bg-[#7C3AED]/10",
+  },
+  {
+    id: "shopify-d2c",
+    name: "Shopify / D2C",
+    toolCount: "18 Tools",
+    summary:
+      "Organize storefront launch steps, COD vs prepaid splits, customer LTV, and conversion checklists.",
+    highlights: [
+      "Shopify Store Setup Checklist",
+      "Customer LTV Calculator",
+      "COD vs Prepaid Analysis Sheet",
+      "Conversion Rate Tracker",
+    ],
+    allTools: [
+      "Product Page Optimization Checklist",
+      "Abandoned Cart Recovery Tracker",
+      "Discount Code Planner",
+      "D2C Website Speed Audit",
+      "App Stack Comparison Sheet",
+      "D2C Shipping Partner Comparison",
+      "Email & SMS Marketing Calendar",
+      "D2C Brand Launch Checklist",
+    ],
+    accent: "text-[#4ADE80] border-[#22C55E]/35 bg-[#22C55E]/10",
   },
 ];
 
@@ -567,12 +1036,13 @@ export const SUMMARY_CHECKLIST: string[] = [
 ];
 
 export const PRICING_INCLUDED: string[] = [
-  "Complete toolkit bundle",
-  "Digital download",
-  "Ready-to-use templates",
-  "Calculators and dashboards",
-  "Business resources",
-  "No recurring subscription fee",
+  "24+ Business Modules — Product Research to Legal",
+  "350+ Templates & Checklists — Ready to Use",
+  "100+ Calculators & KPI Dashboards",
+  "Amazon, Flipkart, Meesho & Shopify / D2C Workflows",
+  "GST, Invoice & P&L Financial Templates",
+  "Editable Excel, Word, PPT & PDF Resources",
+  "Lifetime Access — One-Time Payment, No Subscription",
 ];
 
 export const TRUST_ITEMS = [

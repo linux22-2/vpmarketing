@@ -13,9 +13,7 @@ import { CheckoutLink } from "./CheckoutLink";
 const TRUST_ICONS = [CreditCard, Download, Repeat, Sparkles];
 
 export function PricingSection() {
-  const subLabel = siteConfig.isExternalCheckoutConfigured
-    ? "Secure Checkout • Instant Digital Delivery"
-    : "One-Time Payment • Instant Digital Delivery";
+  const subLabel = "One-Time Payment • Instant Digital Delivery";
 
   return (
     <section
@@ -28,13 +26,17 @@ export function PricingSection() {
             Transparent One-Time Pricing
           </p>
           <h2 className="mt-2 text-2xl font-bold tracking-tight text-white sm:text-3xl lg:text-4xl">
-            One Small Investment. Tools You Can Keep Using.
+            Get the Complete Toolkit for Just{" "}
+            <span className="text-[#397BFF]">{siteConfig.priceDisplay}</span>
           </h2>
+          <p className="mt-3 text-base text-[#AAB7D0] sm:text-lg">
+            One payment. Lifetime access to your purchased bundle. No monthly fees.
+          </p>
         </div>
 
         {/* Single Focused Pricing Card */}
-        <div className="mx-auto mt-10 max-w-lg overflow-hidden rounded-2xl border border-[#397BFF]/45 bg-[#151F35] shadow-2xl">
-          <div className="h-1.5 w-full bg-gradient-to-r from-[#397BFF] to-[#7C3AED]" />
+        <div className="mx-auto mt-10 max-w-xl overflow-hidden rounded-2xl border border-[#397BFF]/50 bg-[#151F35] shadow-2xl shadow-[#397BFF]/15">
+          <div className="h-1.5 w-full bg-gradient-to-r from-[#397BFF] via-[#60A5FA] to-[#7C3AED]" />
 
           <div className="p-6 sm:p-8">
             <p className="text-xs font-bold uppercase tracking-widest text-[#8AB6FF]">
@@ -70,8 +72,8 @@ export function PricingSection() {
               ))}
             </ul>
 
-            <CheckoutLink className="mt-8 inline-flex min-h-[52px] w-full items-center justify-center gap-2 rounded-xl bg-[#397BFF] px-4 py-3.5 text-center text-[15px] font-bold text-white shadow-lg shadow-[#397BFF]/25 transition-colors hover:bg-[#2B68E8] sm:px-6 sm:text-base">
-              <span>Get Complete Toolkit for {siteConfig.priceDisplay}</span>
+            <CheckoutLink className="cta-glow mt-8 inline-flex min-h-[54px] w-full items-center justify-center gap-2 rounded-xl px-4 py-3.5 text-center text-[15px] font-bold text-white transition-all sm:px-6 sm:text-base">
+              <span>Get Instant Access for {siteConfig.priceDisplay}</span>
               <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
             </CheckoutLink>
 

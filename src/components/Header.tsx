@@ -7,8 +7,10 @@ import { siteConfig } from "@/config/site";
 import { CheckoutLink } from "./CheckoutLink";
 
 const NAV_LINKS = [
-  { href: "#whats-inside", label: "What's Inside" },
-  { href: "#benefits", label: "Benefits" },
+  { href: "#whats-inside", label: "Modules" },
+  { href: "#gallery", label: "Tool Previews" },
+  { href: "#platforms", label: "Platforms" },
+  { href: "#calculator", label: "Estimator" },
   { href: "#pricing", label: "Pricing" },
   { href: "#faq", label: "FAQ" },
 ];
@@ -91,15 +93,15 @@ export function Header() {
               {item.label}
             </a>
           ))}
-          <CheckoutLink className="inline-flex min-h-[44px] items-center gap-2 rounded-lg bg-[#397BFF] px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-[#2B68E8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FFC83D]">
-            <span>Get Toolkit</span>
+          <CheckoutLink className="cta-glow inline-flex min-h-[44px] items-center gap-2 rounded-full px-5 py-2 text-sm font-semibold text-white transition-all focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FFC83D]">
+            <span>Get Toolkit — {siteConfig.priceDisplay}</span>
             <ArrowRight className="h-4 w-4" aria-hidden="true" />
           </CheckoutLink>
         </nav>
 
         {/* Mobile actions */}
         <div className="flex items-center gap-1.5 md:hidden">
-          <CheckoutLink className="inline-flex min-h-[44px] items-center justify-center rounded-lg bg-[#397BFF] px-3 py-2 text-xs font-semibold text-white transition-colors hover:bg-[#2B68E8] sm:px-3.5 sm:text-sm">
+          <CheckoutLink className="cta-glow inline-flex min-h-[44px] items-center justify-center rounded-full px-3.5 py-2 text-xs font-semibold text-white transition-all sm:text-sm">
             Get Toolkit
           </CheckoutLink>
           <button
