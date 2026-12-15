@@ -24,7 +24,7 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.siteUrl),
   title: {
-    default: "Ultimate E-Commerce Seller Toolkit | 350+ Templates & Tools",
+    default: "VP Marketing",
     template: `%s | ${siteConfig.brandName}`,
   },
   description:
