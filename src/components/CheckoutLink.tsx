@@ -51,7 +51,7 @@ export function CheckoutLink({
 }: CheckoutLinkProps) {
   return (
     <a
-      href="#contact"
+      href="contact"
       className={className}
       aria-label={ariaLabel}
     >
