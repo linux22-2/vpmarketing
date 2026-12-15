@@ -19,9 +19,11 @@ export const siteConfig = {
   priceDisplay: "₹300",
   currency: "INR",
   accessType: "100% Guaranteed",
-  // siteUrl: rawSiteUrl.replace(/\/+$/, ""),
+  siteUrl: "https://vpmarketing.netlify.app",
   supportEmail: rawSupportEmail,
   supportHours: "Monday to Saturday, 09:00 AM – 08:00 PM IST",
+  checkoutUrl: "#contact",
+  isExternalCheckoutConfigured: false,
   // checkoutUrl: rawCheckoutUrl,
   // isExternalCheckoutConfigured: rawCheckoutUrl.length > 0,
   // getCheckoutHref(): string {

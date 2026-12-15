@@ -69,7 +69,7 @@ export function MobileStickyCTA() {
           ariaLabel="Get Instant Access to Ultimate Toolkit"
           className="inline-flex min-h-[44px] shrink-0 items-center justify-center rounded-lg bg-[#397BFF] px-4 py-2 text-xs font-bold text-white transition-colors hover:bg-[#2B68E8] sm:text-sm"
         >
-          Get Instant Access
+          Contact
         </CheckoutLink>
       </div>
     </div>
