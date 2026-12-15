@@ -34,7 +34,7 @@ export interface GalleryItem {
   id: string;
   title: string;
   fileName: string;
-  format: "Excel" | "Sheets";
+  format: string;
   category: Exclude<GalleryCategory, "All">;
   description: string;
   image: string;
