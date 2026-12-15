@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Mail, Clock } from "lucide-react";
+import { Phone, Clock } from "lucide-react";
 import { PolicyShell } from "@/components/PolicyShell";
 import { siteConfig } from "@/config/site";
 
@@ -15,24 +15,24 @@ export default function ContactPage() {
       subtitle={`Support for ${siteConfig.productName}`}
     >
       <p>
-        If you have questions before purchasing, need help accessing your
-        digital download, or require assistance with an existing order, please
+        If you have questions before purchasing, need help for materials doubts
+        ,or require assistance with an existing order, please
         reach out using the support details below.
       </p>
 
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
         <div className="rounded-xl border border-white/10 bg-[#151F35] p-5">
           <div className="flex items-center gap-2.5 text-white">
-            <Mail className="h-5 w-5 text-[#8AB6FF]" aria-hidden="true" />
-            <h2 className="text-base font-bold">Support Email</h2>
+            <Phone className="h-5 w-5 text-[#8AB6FF]" aria-hidden="true" />
+            <h2 className="text-base font-bold">Support Phone & What's app number</h2>
           </div>
           <p className="mt-2 text-sm text-[#AAB7D0]">
             <a
-              href={`mailto:${siteConfig.supportEmail}`}
+              href="tel:+917667701770"
               className="font-semibold text-[#FFC83D] underline underline-offset-2 hover:text-white"
             >
-              {siteConfig.supportEmail}
-            </a>
+              7667701770
+          </a>
           </p>
         </div>
 
@@ -49,12 +49,20 @@ export default function ContactPage() {
 
       <section className="space-y-2 pt-2">
         <h2 className="text-lg font-bold text-white">
-          For Faster Download Assistance
+          For Faster Quote &amp; Dispatch Assistance
         </h2>
         <p>
-          When writing about an order or download link, please include the email
-          address used during checkout and your payment transaction reference so
-          we can locate your order quickly.
+          When calling or messaging{" "}
+          <a
+            href="tel:+917667701770"
+            className="font-semibold text-[#FFC83D] underline underline-offset-2 hover:text-white"
+          >
+            7667701770
+          </a>{" "}
+          for a material quote or delivery update, please share your site location,
+          required brands and quantities (cement bags, TMT steel sizes, paint, or
+          aggregates), or your GST invoice / weighbridge slip number so our yard team
+          can assist you quickly.
         </p>
       </section>
     </PolicyShell>

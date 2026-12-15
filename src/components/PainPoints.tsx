@@ -35,11 +35,11 @@ export function PainPoints() {
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-2xl text-center">
           <h2 className="text-2xl font-bold tracking-tight text-white sm:text-3xl lg:text-4xl">
-            Running an Online Business Shouldn&apos;t Feel This Complicated.
+            Sourcing Construction Materials Shouldn't Feel This Complicated.
           </h2>
           <p className="mt-3 text-base text-[#AAB7D0] sm:text-lg">
-            Every seller faces challenges. The right tools make everyday
-            business tasks easier.
+            Every builder, contractor, and homeowner faces supply hurdles. 
+            VP Marketing makes wholesale hardware sourcing across Tamil Nadu fast, transparent, and hassle-free.
           </p>
         </div>
 
@@ -64,9 +64,9 @@ export function PainPoints() {
 
         <div className="mt-8 rounded-xl border border-[#397BFF]/25 bg-[#080D1B]/70 px-5 py-4 text-center">
           <p className="text-base font-bold text-white sm:text-lg">
-            One Toolkit.{" "}
+            VP Marketing.{" "}
             <span className="text-[#FFC83D]">
-              Multiple Business Problems Solved.
+              Multiple Construction Problems Solved.
             </span>
           </p>
         </div>

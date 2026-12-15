@@ -10,18 +10,18 @@ const rawSupportEmail =
   "support@sellerkit.example.com";
 
 export const siteConfig = {
-  brandName: "SellerKit",
-  productName: "Ultimate E-Commerce Seller Toolkit",
-  tagline: "Sell Smarter. Grow Faster.",
+  brandName: "VP Marketing",
+  productName: "Cement, Steel, Electrical & Paint Shop",
+  tagline: "Buy Smarter. Build Faster.",
   description:
-    "Ready-to-use e-commerce profit calculators, inventory trackers, seller dashboards, finance templates, and checklists for Indian online sellers.",
-  price: 299,
-  priceDisplay: "₹299",
+    "VP Marketing is a comprehensive e-commerce platform designed to streamline the buying process for construction materials. Our platform offers a wide range of products, including cement, steel, electrical supplies, and paint, all sourced from trusted suppliers. With our user-friendly interface and advanced search capabilities, customers can easily find the materials they need for their construction projects. We prioritize quality, affordability, and convenience, ensuring that our customers have access to the best products at competitive prices. Whether you're a contractor, builder, or DIY enthusiast, VP Marketing is your go-to destination for all your construction material needs.",
+  price: 300,
+  priceDisplay: "₹300",
   currency: "INR",
-  accessType: "Lifetime Access — One-Time Payment",
+  accessType: "100% Guaranteed",
   siteUrl: rawSiteUrl.replace(/\/+$/, ""),
   supportEmail: rawSupportEmail,
-  supportHours: "Monday to Saturday, 10:00 AM – 6:00 PM IST",
+  supportHours: "Monday to Saturday, 09:00 AM – 08:00 PM IST",
   checkoutUrl: rawCheckoutUrl,
   isExternalCheckoutConfigured: rawCheckoutUrl.length > 0,
   getCheckoutHref(): string {

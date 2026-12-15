@@ -3,10 +3,10 @@ import { siteConfig } from "@/config/site";
 
 const POLICY_LINKS = [
   { href: "/contact", label: "Contact Us" },
-  { href: "/privacy-policy", label: "Privacy Policy" },
-  { href: "/terms", label: "Terms & Conditions" },
-  { href: "/refund-policy", label: "Refund Policy" },
-  { href: "/digital-delivery", label: "Digital Delivery Policy" },
+  // { href: "/privacy-policy", label: "Privacy Policy" },
+  // { href: "/terms", label: "Terms & Conditions" },
+  // { href: "/refund-policy", label: "Refund Policy" },
+  // { href: "/digital-delivery", label: "Digital Delivery Policy" },
 ];
 
 export function Footer() {
@@ -20,14 +20,15 @@ export function Footer() {
               className="inline-flex items-center gap-2.5 text-base font-bold text-white"
             >
               <span className="flex h-7 w-7 items-center justify-center rounded-md bg-[#397BFF] text-xs font-extrabold text-white">
-                SK
+                VP
               </span>
               <span>{siteConfig.brandName}</span>
             </Link>
             <p className="mt-3 max-w-md text-sm leading-relaxed text-[#AAB7D0]">
-              {siteConfig.productName} — {siteConfig.tagline} Practical
-              spreadsheets, profit calculators, dashboards, and templates built
-              for everyday e-commerce operations.
+              {siteConfig.productName} — {siteConfig.tagline} 
+                Your Trusted Partner for Home & Construction
+                Authorized Wholesale Hardware Dealer
+                Building Strong Foundations. Wishing You Good Health.
             </p>
           </div>
 
@@ -43,7 +44,7 @@ export function Footer() {
               </li>
               <li>
                 <Link href="/#gallery" className="hover:text-white">
-                  Tool Previews
+                  Materials
                 </Link>
               </li>
               <li>
@@ -77,12 +78,11 @@ export function Footer() {
 
         <div className="mt-6 flex flex-col gap-2 text-xs text-[#AAB7D0]/80 sm:flex-row sm:items-center sm:justify-between">
           <p>
-            © {new Date().getFullYear()} {siteConfig.brandName}. All rights
+            © 2027 {siteConfig.brandName}. All rights
             reserved.
           </p>
           <p>
-            Independent seller resource bundle. Not affiliated with or endorsed
-            by Meesho, Amazon, Flipkart, or Shopify.
+            Thimmarajampettai, Walajabad, Kanchipuram, Tamil Nadu - 63160
           </p>
         </div>
       </div>

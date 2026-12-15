@@ -9,10 +9,11 @@ import { CheckoutLink } from "./CheckoutLink";
 const NAV_LINKS = [
   { href: "#whats-inside", label: "Modules" },
   { href: "#gallery", label: "Tool Previews" },
-  { href: "#platforms", label: "Platforms" },
+  // { href: "#platforms", label: "Platforms" },
   { href: "#calculator", label: "Estimator" },
-  { href: "#pricing", label: "Pricing" },
+  // { href: "#pricing", label: "Pricing" },
   { href: "#faq", label: "FAQ" },
+  { href: "contact", label: "Contact Us" },
 ];
 
 export function Header() {
@@ -74,7 +75,7 @@ export function Header() {
               {siteConfig.brandName}
             </span>
             <span className="hidden text-[11px] font-medium text-[#AAB7D0] sm:block">
-              Seller Toolkit
+              Hardware shop
             </span>
           </span>
         </Link>
@@ -94,7 +95,7 @@ export function Header() {
             </a>
           ))}
           <CheckoutLink className="cta-glow inline-flex min-h-[44px] items-center gap-2 rounded-full px-5 py-2 text-sm font-semibold text-white transition-all focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FFC83D]">
-            <span>Get Toolkit — {siteConfig.priceDisplay}</span>
+            <span>Cement Starts — {siteConfig.priceDisplay}</span>
             <ArrowRight className="h-4 w-4" aria-hidden="true" />
           </CheckoutLink>
         </nav>

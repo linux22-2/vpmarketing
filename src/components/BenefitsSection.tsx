@@ -11,14 +11,15 @@ export function BenefitsSection() {
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-12">
           <div className="lg:col-span-4">
             <p className="text-xs font-semibold uppercase tracking-wider text-[#8AB6FF]">
-              Practical Seller Benefits
+              PRACTICAL BUILDER BENEFITS
             </p>
             <h2 className="mt-2.5 text-2xl font-bold tracking-tight text-white sm:text-3xl lg:text-4xl">
-              Spend Less Time Managing. More Time Growing.
+              Spend Less Time Sourcing. More Time Building.
             </h2>
             <p className="mt-3 text-base leading-relaxed text-[#AAB7D0]">
-              Built to remove spreadsheet guesswork so you can focus on sourcing,
-              pricing accurately, and running cleaner daily operations.
+              VP Marketing brings cement, TMT steel, electricals, and painting solutions 
+              together under one roof so contractors and homeowners can procure faster 
+              and keep projects on schedule.
             </p>
           </div>
 

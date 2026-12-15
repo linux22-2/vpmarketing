@@ -42,7 +42,7 @@ export const metadata: Metadata = {
       "Get ready-to-use e-commerce seller calculators, dashboards, spreadsheets, and business templates. Complete digital toolkit for online sellers at ₹299.",
     images: [
       {
-        url: "/images/real/hero-poster.png",
+        url: "/images/vp-marketing/hero-poster.png",
         width: 1254,
         height: 1254,
         alt: "Ultimate E-Commerce Seller Toolkit promotional showcase and dashboard preview",
@@ -54,7 +54,7 @@ export const metadata: Metadata = {
     title: "Ultimate E-Commerce Seller Toolkit | 350+ Templates & Tools",
     description:
       "Ready-to-use calculators, dashboards, inventory trackers, and business templates for online sellers at ₹299.",
-    images: ["/images/real/hero-poster.png"],
+    images: ["/images/vp-marketing/hero-poster.png"],
   },
 };
 

@@ -5,10 +5,10 @@ import { siteConfig } from "@/config/site";
 import { CheckoutLink } from "./CheckoutLink";
 
 const HERO_PLATFORMS = [
-  { label: "Amazon India", icon: ShoppingBag },
-  { label: "Flipkart", icon: Package },
-  { label: "Meesho", icon: Store },
-  { label: "Shopify / D2C", icon: Layers },
+  { label: "100% Guaranteed", icon: ShoppingBag },
+  { label: "Shipping", icon: Package },
+  { label: "Site Delivery", icon: Store },
+  { label: "Easy Setup", icon: Layers },
 ] as const;
 
 export function HeroSection() {
@@ -24,14 +24,14 @@ export function HeroSection() {
             <div className="order-1">
               <p className="inline-flex items-center gap-2 rounded-full border border-[#397BFF]/35 bg-[#10182B]/90 px-3.5 py-1.5 text-xs font-semibold uppercase tracking-wider text-[#8AB6FF]">
                 <span className="h-2 w-2 rounded-full bg-[#22C55E]" aria-hidden="true" />
-                <span>Ultimate E-Commerce Seller Toolkit</span>
+                <span>Hardware Materials</span>
               </p>
 
               <h1 className="mt-4 text-[1.9rem] font-extrabold leading-[1.12] tracking-tight text-white sm:text-4xl lg:text-[2.95rem]">
-                Tools to Run, Manage &amp; Grow Your{" "}
-                <span className="text-[#397BFF]">E-Commerce Business</span>{" "}
+                Cement, Steels &amp; Electricals {" "}
+                <span className="text-[#397BFF]">Hardware things</span>{" "}
                 <span className="whitespace-nowrap">
-                  — For Just{" "}
+                  — Starts{" "}
                   <span className="underline decoration-[#22C55E] decoration-4 underline-offset-4">
                     {siteConfig.priceDisplay}
                   </span>
@@ -39,9 +39,7 @@ export function HeroSection() {
               </h1>
 
               <p className="mt-4 text-base leading-relaxed text-[#AAB7D0] sm:text-lg">
-                24+ Business Modules covering Amazon India, Flipkart, Meesho,
-                and Shopify / D2C workflows. Ready-to-use Excel calculators,
-                dashboards, SOP templates, and checklists in one toolkit.
+                We are VP Marketing, a trusted supplier of construction materials, offering a wide range of products including Cement, Steels, Electrical supplies, and Paints. Our platform is designed to help Contractors, Builders, and Retailers succeed in the hardware business.
               </p>
 
               {/* Platform & Bundle Pills */}
@@ -76,7 +74,7 @@ export function HeroSection() {
             <div className="hidden lg:mt-8 lg:block">
               <div className="flex flex-wrap items-center gap-4">
                 <CheckoutLink className="cta-glow inline-flex min-h-[54px] items-center justify-center gap-2.5 rounded-xl px-7 py-3.5 text-base font-bold text-white transition-all focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FFC83D]">
-                  <span>Get Complete Toolkit — {siteConfig.priceDisplay}</span>
+                  <span>Material starts from — {siteConfig.priceDisplay}</span>
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </CheckoutLink>
 
@@ -84,12 +82,12 @@ export function HeroSection() {
                   href="#whats-inside"
                   className="inline-flex min-h-[48px] items-center gap-1.5 px-2 text-sm font-semibold text-[#AAB7D0] transition-colors hover:text-white"
                 >
-                  <span>Explore 24 Modules</span>
+                  <span>Explore our Materials</span>
                   <ArrowDown className="h-4 w-4" aria-hidden="true" />
                 </a>
               </div>
               <p className="mt-3 text-xs font-medium text-[#AAB7D0]">
-                One-Time Payment • Instant Digital Access • Lifetime Access
+                • Single Payment  • One day delivery • Trusted Supplier
               </p>
             </div>
           </div>
@@ -99,7 +97,7 @@ export function HeroSection() {
             <div className="relative mx-auto max-w-lg overflow-hidden rounded-2xl border border-[#397BFF]/25 bg-[#10182B] p-2 shadow-2xl shadow-[#397BFF]/10 sm:p-3 lg:max-w-none">
               <div className="overflow-hidden rounded-xl bg-[#080D1B]">
                 <Image
-                  src="/images/real/hero-poster.png"
+                  src="/images/vp-marketing/hero-poster.png"
                   alt="Ultimate E-Commerce Seller Toolkit promotional showcase featuring business dashboard, modules, checklist, and ₹299 lifetime validity"
                   width={1254}
                   height={1254}
@@ -127,7 +125,7 @@ export function HeroSection() {
               href="#whats-inside"
               className="mt-2 inline-flex min-h-[44px] items-center justify-center gap-1.5 text-sm font-semibold text-[#8AB6FF] hover:text-white"
             >
-              <span>Explore 24 Modules</span>
+              <span>Explore our Materials</span>
               <ArrowDown className="h-4 w-4" aria-hidden="true" />
             </a>
           </div>

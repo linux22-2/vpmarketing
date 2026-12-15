@@ -68,14 +68,13 @@ export function ProductGallery() {
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-2xl text-center">
           <p className="text-xs font-semibold uppercase tracking-wider text-[#8AB6FF]">
-            Tool Previews
+            YARD & STOCK PREVIEWS
           </p>
           <h2 className="mt-2 text-2xl font-bold tracking-tight text-white sm:text-3xl lg:text-4xl">
-            See the Actual Tools Before You Buy.
+            Inspect Our Wholesale Stock Before You Order.
           </h2>
           <p className="mt-3 text-base text-[#AAB7D0] sm:text-lg">
-            Explore previews of the spreadsheets, calculators, dashboards, and
-            templates included in the toolkit.
+            Browse real photos of our covered cement godowns, weighbridge-verified TMT steel bundles, Nippon Paint tinting counter, and MEP inventory at VP Marketing.
           </p>
         </div>
 

@@ -51,14 +51,14 @@ export default function HomePage() {
         <BenefitsSection />
         <ToolkitModules />
         <ProductGallery />
-        <PlatformCoverage />
-        <AudienceSection />
+        {/* <PlatformCoverage /> */}
+        {/* <AudienceSection /> */}
         <SavingsCalculator />
-        <HowItWorks />
-        <ToolkitSummary />
-        <PricingSection />
+        {/* <HowItWorks /> */}
+        {/* <ToolkitSummary /> */}
+        {/* <PricingSection /> */}
         <FAQSection />
-        <FinalCTA />
+        {/* <FinalCTA /> */}
       </main>
       <Footer />
       <MobileStickyCTA />

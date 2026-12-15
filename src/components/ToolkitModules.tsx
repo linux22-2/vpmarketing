@@ -23,13 +23,13 @@ export function ToolkitModules() {
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-2xl text-center">
           <p className="text-xs font-semibold uppercase tracking-wider text-[#8AB6FF]">
-            What&apos;s Inside
+            WHAT'S IN STOCK
           </p>
           <h2 className="mt-2 text-2xl font-bold tracking-tight text-white sm:text-3xl lg:text-4xl">
-            Everything Inside Your Toolkit
+            Complete Wholesale Building Materials Under One Roof
           </h2>
           <p className="mt-3 text-base text-[#AAB7D0] sm:text-lg">
-            24+ Business Modules · 350+ Templates &amp; Checklists · 100+ Calculators &amp; Tools
+            11+ Cement Brands · 4 TMT Steel Brands · Authorized Nippon Paint Dealer · Plumbing Materials · Bricks, Sands & MEP
           </p>
         </div>
 
@@ -89,7 +89,7 @@ export function ToolkitModules() {
               </p>
             </div>
             <CheckoutLink className="cta-glow inline-flex min-h-[48px] shrink-0 items-center justify-center gap-2 rounded-xl px-5 py-3 text-sm font-bold text-white transition-all">
-              <span>Unlock All Modules — {siteConfig.priceDisplay}</span>
+              <span>Material Starts from — {siteConfig.priceDisplay}</span>
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </CheckoutLink>
           </div>
