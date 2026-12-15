@@ -57,11 +57,11 @@ export function MobileStickyCTA() {
       <div className="mx-auto flex max-w-md items-center justify-between gap-3">
         <div className="min-w-0">
           <p className="truncate text-[10px] font-bold uppercase tracking-wider text-[#AAB7D0]">
-            ULTIMATE TOOLKIT
+            MATERIAL STARTS
           </p>
           <p className="truncate text-sm font-extrabold text-white">
             <span className="text-[#FFC83D]">{siteConfig.priceDisplay}</span>{" "}
-            <span className="font-medium text-[#AAB7D0]">| Lifetime Access</span>
+            <span className="font-medium text-[#AAB7D0]">| BOOK TODAY</span>
           </p>
         </div>
 

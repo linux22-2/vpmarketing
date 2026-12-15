@@ -12,26 +12,26 @@ export function CheckoutLink({
   className = "",
   ariaLabel,
 }: CheckoutLinkProps) {
-  const href = siteConfig.getCheckoutHref();
-  const isExternal = siteConfig.isExternalCheckout();
+  // const href = siteConfig.getCheckoutHref();
+  // const isExternal = siteConfig.isExternalCheckout();
 
-  if (isExternal) {
-    return (
-      <a
-        href={href}
-        target="_blank"
-        rel="noopener noreferrer"
-        className={className}
-        aria-label={ariaLabel}
-      >
-        {children}
-      </a>
-    );
-  }
+  // if (isExternal) {
+  //   return (
+  //     <a
+  //       href={href}
+  //       target="_blank"
+  //       rel="noopener noreferrer"
+  //       className={className}
+  //       aria-label={ariaLabel}
+  //     >
+  //       {children}
+  //     </a>
+  //   );
+  // }
 
-  return (
-    <Link href={href} className={className} aria-label={ariaLabel}>
-      {children}
-    </Link>
-  );
+  // return (
+  //   <Link href={href} className={className} aria-label={ariaLabel}>
+  //     {children}
+  //   </Link>
+  // );
 }

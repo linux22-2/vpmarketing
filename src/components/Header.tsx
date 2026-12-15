@@ -103,7 +103,7 @@ export function Header() {
         {/* Mobile actions */}
         <div className="flex items-center gap-1.5 md:hidden">
           <CheckoutLink className="cta-glow inline-flex min-h-[44px] items-center justify-center rounded-full px-3.5 py-2 text-xs font-semibold text-white transition-all sm:text-sm">
-            Get Toolkit
+            Contact
           </CheckoutLink>
           <button
             type="button"

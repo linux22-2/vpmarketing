@@ -22,7 +22,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL(siteConfig.siteUrl),
+  // metadataBase: new URL(siteConfig.siteUrl),
   title: {
     default: "VP Marketing",
     template: `%s | ${siteConfig.brandName}`,

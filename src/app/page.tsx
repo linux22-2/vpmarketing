@@ -23,7 +23,7 @@ export default function HomePage() {
     "@type": "Product",
     name: siteConfig.productName,
     description: siteConfig.description,
-    image: `${siteConfig.siteUrl}/images/real/hero-poster.png`,
+    image: `${siteConfig}/images/real/hero-poster.png`,
     brand: {
       "@type": "Brand",
       name: siteConfig.brandName,
@@ -33,7 +33,7 @@ export default function HomePage() {
       priceCurrency: siteConfig.currency,
       price: String(siteConfig.price),
       availability: "https://schema.org/InStock",
-      url: siteConfig.getCheckoutHref(),
+      // url: siteConfig.getCheckoutHref(),
     },
   };
 
