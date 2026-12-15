@@ -35,25 +35,25 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_IN",
-    url: "/",
+    url: "https://vpmarketingpalani.netlify.app/",
     siteName: siteConfig.brandName,
-    title: "Ultimate E-Commerce Seller Toolkit | 350+ Templates & Tools",
+    title: "VP Marketing | Wholesale Hardware & Building Materials",
     description:
-      "Get ready-to-use e-commerce seller calculators, dashboards, spreadsheets, and business templates. Complete digital toolkit for online sellers at ₹299.",
+      "Wholesale cement, TMT steel, paints, plumbing, electricals, bricks, and building materials.",
     images: [
       {
         url: "/images/vp-marketing/hero-poster.png",
         width: 1254,
         height: 1254,
-        alt: "Ultimate E-Commerce Seller Toolkit promotional showcase and dashboard preview",
+        alt: "VP Marketing p",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Ultimate E-Commerce Seller Toolkit | 350+ Templates & Tools",
+    title: "VP Marketing | Wholesale Hardware & Building Materials",
     description:
-      "Ready-to-use calculators, dashboards, inventory trackers, and business templates for online sellers at ₹299.",
+      "Wholesale cement, TMT steel, paints, plumbing, electricals, bricks, and building materials.",
     images: ["/images/vp-marketing/hero-poster.png"],
   },
 };
